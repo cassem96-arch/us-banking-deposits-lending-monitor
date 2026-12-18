@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2026-08-07,DPSACBW027SBOG,Total Bank Deposits,19498.862,0.006724,Up,Uptrend,Low,True
+2024-04-26,DPSACBW027SBOG,Total Bank Deposits,17555.1434,0.006371,Up,Downtrend,High,True
+2024-02-02,DPSACBW027SBOG,Total Bank Deposits,17525.9189,0.005787,Up,Uptrend,High,True
+2024-04-19,DPSACBW027SBOG,Total Bank Deposits,17444.0119,-0.005532,Down,Uptrend,High,True
+2026-07-17,DPSACBW027SBOG,Total Bank Deposits,19470.6399,0.00535,Up,Uptrend,Medium,True
+2025-01-10,DPSACBW027SBOG,Total Bank Deposits,17910.2887,0.005329,Up,Uptrend,Medium,True
+2025-11-14,DPSACBW027SBOG,Total Bank Deposits,18524.5558,0.004763,Up,Uptrend,Low,True
+2026-11-20,DPSACBW027SBOG,Total Bank Deposits,19920.0983,0.004717,Up,Uptrend,Low,False
+2026-09-11,DPSACBW027SBOG,Total Bank Deposits,19661.2618,0.004637,Up,Uptrend,Low,False
+2024-11-29,DPSACBW027SBOG,Total Bank Deposits,17894.3716,0.004566,Up,Uptrend,Medium,True

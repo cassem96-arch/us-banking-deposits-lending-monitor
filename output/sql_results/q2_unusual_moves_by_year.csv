@@ -1,0 +1,19 @@
+series_id,series_name,year,total_unusual,up_flags,down_flags
+CASACBW027SBOG,Bank Cash Assets,2024,6.0,2.0,4.0
+CASACBW027SBOG,Bank Cash Assets,2025,4.0,1.0,3.0
+CASACBW027SBOG,Bank Cash Assets,2026,4.0,3.0,1.0
+CLSACBW027SBOG,Consumer Loans,2024,4.0,3.0,1.0
+CLSACBW027SBOG,Consumer Loans,2025,5.0,3.0,2.0
+CLSACBW027SBOG,Consumer Loans,2026,7.0,6.0,1.0
+DPSACBW027SBOG,Total Bank Deposits,2024,5.0,4.0,1.0
+DPSACBW027SBOG,Total Bank Deposits,2025,6.0,5.0,1.0
+DPSACBW027SBOG,Total Bank Deposits,2026,5.0,5.0,0.0
+RELACBW027SBOG,Real Estate Loans,2024,4.0,3.0,1.0
+RELACBW027SBOG,Real Estate Loans,2025,6.0,6.0,0.0
+RELACBW027SBOG,Real Estate Loans,2026,8.0,7.0,1.0
+TOTCI,Commercial & Industrial Loans,2024,5.0,3.0,2.0
+TOTCI,Commercial & Industrial Loans,2025,4.0,2.0,2.0
+TOTCI,Commercial & Industrial Loans,2026,6.0,5.0,1.0
+TOTLL,Total Loans & Leases,2024,4.0,4.0,0.0
+TOTLL,Total Loans & Leases,2025,15.0,15.0,0.0
+TOTLL,Total Loans & Leases,2026,11.0,11.0,0.0

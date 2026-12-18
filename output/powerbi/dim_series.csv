@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+DPSACBW027SBOG,Total Bank Deposits,$B,pct,"Weekly, billions of dollars",True,False
+TOTLL,Total Loans & Leases,$B,pct,"Weekly, billions of dollars",False,False
+TOTCI,Commercial & Industrial Loans,$B,pct,"Weekly, billions of dollars",False,False
+RELACBW027SBOG,Real Estate Loans,$B,pct,"Weekly, billions of dollars",False,False
+CLSACBW027SBOG,Consumer Loans,$B,pct,"Weekly, billions of dollars",False,False
+CASACBW027SBOG,Bank Cash Assets,$B,pct,"Weekly, billions of dollars",False,True

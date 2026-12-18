@@ -1,0 +1,31 @@
+{
+  "cleaning": {
+    "frequency": "weekly",
+    "warmup_start": "2023-06-01",
+    "analysis_start": "2024-01-05",
+    "common_end_date": "2026-12-04",
+    "rows_loaded": 183,
+    "holiday_rows_dropped": 0,
+    "partial_rows_after_end_dropped": 0,
+    "leading_na_rows_dropped": 0,
+    "ffill_counts": {
+      "DPSACBW027SBOG": 0,
+      "TOTLL": 0,
+      "TOTCI": 0,
+      "RELACBW027SBOG": 0,
+      "CLSACBW027SBOG": 0,
+      "CASACBW027SBOG": 0
+    },
+    "total_ffilled_cells": 0,
+    "rows_kept_with_warmup": 183,
+    "obs_in_window": 153,
+    "missing_values_remaining": 0
+  },
+  "regime_cuts": {
+    "regime_series": "CASACBW027SBOG",
+    "regime_label": "Bank Cash Assets",
+    "q33": 3118.5332,
+    "q67": 3320.4006
+  },
+  "primary_series": "DPSACBW027SBOG"
+}

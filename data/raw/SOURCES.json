@@ -1,0 +1,78 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "DPSACBW027SBOG",
+      "name": "Total Bank Deposits",
+      "frequency": "Weekly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/DPSACBW027SBOG",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DPSACBW027SBOG",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1973-01-03",
+      "last_observation": "2026-12-02",
+      "rows": 2814,
+      "sha256": "10581cd0dd1849084180eb724dc5d4b7ddd67473ed7f653507e03a22a920c6e0"
+    },
+    {
+      "series_id": "TOTLL",
+      "name": "Total Loans & Leases",
+      "frequency": "Weekly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/TOTLL",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TOTLL",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1973-01-03",
+      "last_observation": "2026-12-02",
+      "rows": 2814,
+      "sha256": "f601e1e5728eeee0dd2aef007b89485b579bf462b5aa3d34e87b361c7bde8bec"
+    },
+    {
+      "series_id": "TOTCI",
+      "name": "Commercial & Industrial Loans",
+      "frequency": "Weekly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/TOTCI",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TOTCI",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1973-01-03",
+      "last_observation": "2026-12-02",
+      "rows": 2814,
+      "sha256": "c1c8612cca828cfcd2bbe78373b6e7f39d382bd26b72a477fd2dca5aeefc0584"
+    },
+    {
+      "series_id": "RELACBW027SBOG",
+      "name": "Real Estate Loans",
+      "frequency": "Weekly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/RELACBW027SBOG",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RELACBW027SBOG",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1973-01-03",
+      "last_observation": "2026-12-02",
+      "rows": 2814,
+      "sha256": "2da0eef971f0c93ddfff1fd9957ce4f63c8a9474a0e51ac84d5b94d7f9fb2057"
+    },
+    {
+      "series_id": "CLSACBW027SBOG",
+      "name": "Consumer Loans",
+      "frequency": "Weekly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/CLSACBW027SBOG",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLSACBW027SBOG",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1973-01-03",
+      "last_observation": "2026-12-02",
+      "rows": 2814,
+      "sha256": "a689d0b697a5f3618856c021c552d2501df38b6df4c18eee2f4f73dd9fe04dfb"
+    },
+    {
+      "series_id": "CASACBW027SBOG",
+      "name": "Bank Cash Assets",
+      "frequency": "Weekly, billions of dollars",
+      "url": "https://fred.stlouisfed.org/series/CASACBW027SBOG",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CASACBW027SBOG",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1973-01-03",
+      "last_observation": "2026-12-02",
+      "rows": 2814,
+      "sha256": "e48778423da10352699be7efb167656e6c40e5971f3e577e4a06dd2d114d2afb"
+    }
+  ]
+}
